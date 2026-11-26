@@ -27,7 +27,7 @@
 <ul>
   <li><strong>Indirizzo email</strong>: utilizzato per la registrazione e l'accesso all'app tramite Supabase Authentication.</li>
   <li><strong>Taglie, misure corporee e note</strong>: inserite volontariamente dall'utente per tenere traccia delle proprie taglie di abbigliamento.</li>
-  <li><strong>Immagini di etichette</strong>: scattate dalla fotocamera e processate localmente sul dispositivo per il riconoscimento automatico di marca e taglia. Le immagini non vengono mai caricate sui nostri server; viene salvato solo il testo eventualmente confermato dall'utente.</li>
+  <li><strong>Immagini di etichette</strong>: scattate dalla fotocamera e processate localmente sul dispositivo per il riconoscimento automatico di marca e taglia. Le immagini non vengono mai caricate sui nostri server. Del risultato della scansione vengono invece salvati il testo letto dall'etichetta e i valori riconosciuti (marca, taglia), per migliorare nel tempo il riconoscimento.</li>
   <li><strong>Preferenze dell'app</strong>: unità di misura preferita (cm/pollici), nome visualizzato, icona avatar.</li>
 </ul>
 <p>Vestinner non utilizza Facebook, non richiede l'accesso ai tuoi contatti e non raccoglie dati di localizzazione.</p>
@@ -44,10 +44,10 @@
 <p>Vestinner si appoggia ai seguenti servizi tecnici per funzionare. Non vendiamo né condividiamo i tuoi dati per scopi pubblicitari o di marketing.</p>
 <ul>
   <li><strong>Supabase</strong> (database e autenticazione): memorizza in modo sicuro email, taglie, misure e preferenze. I server si trovano nell'Unione Europea. Privacy policy: <a href="https://supabase.com/privacy">supabase.com/privacy</a></li>
-  <li><strong>Google ML Kit</strong> (riconoscimento testo/OCR): elabora le foto delle etichette interamente sul dispositivo. Nessuna immagine viene inviata a Google o ai nostri server. Privacy policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+  <li><strong>Google ML Kit</strong> (riconoscimento testo/OCR): elabora le foto delle etichette interamente sul dispositivo. Le immagini non vengono inviate a Google né ai nostri server. Come altre librerie Google, ML Kit può però inviare a Google dati tecnici di diagnostica (modello del dispositivo, versione del sistema e dell'app, metriche di prestazione, un identificativo di installazione), cifrati e senza le tue foto né i tuoi dati personali. Privacy policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
   <li><strong>Google Play Services / Apple App Store services</strong>: servizi di sistema necessari per il funzionamento base dell'app sul dispositivo (installazione, aggiornamenti). Non vengono usati per pubblicità o analisi.</li>
 </ul>
-<p>Vestinner non integra Facebook SDK, Google Analytics, Firebase Analytics o servizi pubblicitari di alcun tipo.</p>
+<p>Vestinner non integra Facebook, strumenti di analisi di terze parti o servizi pubblicitari di alcun tipo.</p>
 
 <h2>4. Sicurezza dei dati</h2>
 <p>I tuoi dati sono protetti mediante:</p>
@@ -67,8 +67,13 @@
 </ul>
 <p>Per esercitare questi diritti, contattaci all'indirizzo email indicato di seguito.</p>
 
-<h2>6. Conservazione ed eliminazione dei dati</h2>
-<p>I dati vengono conservati finché l'account è attivo. Puoi eliminare i tuoi dati in qualsiasi momento dalla sezione Profilo dell'app: tutti i dati personali associati (articoli, brand, misure, scansioni, link di condivisione) vengono eliminati immediatamente. L'indirizzo email usato per l'accesso viene rimosso dai sistemi di autenticazione entro 30 giorni.</p>
+<h2 id="elimina-account">6. Come eliminare il tuo account e i tuoi dati</h2>
+<p>I dati vengono conservati finché l'account è attivo. Puoi eliminarli in due modi:</p>
+<ul>
+  <li><strong>Dall'app</strong>: apri Vestinner, vai nella sezione Profilo e tocca &laquo;Elimina account&raquo;, poi conferma. Tutti i dati personali associati (articoli, brand, misure, scansioni, link di condivisione) vengono eliminati immediatamente.</li>
+  <li><strong>Via email</strong>, se hai disinstallato l'app o non riesci ad accedere: scrivi all'indirizzo indicato nella sezione Contatti dall'email con cui ti sei registrato, con oggetto &laquo;Eliminazione account Vestinner&raquo;. Eliminiamo i dati entro 30 giorni.</li>
+</ul>
+<p>L'indirizzo email usato per l'accesso viene rimosso dai sistemi di autenticazione entro 30 giorni dalla cancellazione. Non conserviamo altri dati dopo l'eliminazione.</p>
 
 <h2>7. Minori</h2>
 <p>Vestinner non è destinata a minori di 13 anni. Non raccogliamo consapevolmente dati di minori. Se sei genitore e ritieni che tuo figlio abbia fornito dati personali, contattaci per la rimozione.</p>
@@ -78,7 +83,7 @@
 
 <h2>9. Contatti</h2>
 <p>Per qualsiasi domanda sulla privacy o per esercitare i tuoi diritti, contattaci a:</p>
-<p><strong>Email</strong>: vestinner@gmail.com </p>
+<p><strong>Email</strong>: [INSERISCI QUI LA TUA EMAIL]</p>
 <p><strong>App</strong>: Vestinner</p>
 
 </body>
