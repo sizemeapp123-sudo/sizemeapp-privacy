@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vestinner — Conferma email</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      max-width: 480px;
+      margin: 0 auto;
+      padding: 64px 24px;
+      color: #333;
+      line-height: 1.6;
+      text-align: center;
+    }
+    h1 { color: #1A56DB; margin-bottom: 8px; }
+    .icon { font-size: 56px; }
+    .box { display: none; }
+    .small { color: #777; font-size: 14px; margin-top: 32px; }
+  </style>
+</head>
+<body>
+
+<!-- Caso normale: Supabase ha verificato l'email e ci ha rimandato qui -->
+<div id="ok" class="box">
+  <div class="icon">✅</div>
+  <h1>Email confermata</h1>
+  <p>Il tuo indirizzo è stato verificato.</p>
+  <p>Torna all'app <strong>Vestinner</strong> e accedi con la tua email e la tua password.</p>
+</div>
+
+<!-- Caso link già usato o scaduto: succede spesso perché alcuni programmi
+     di posta aprono il link in automatico prima dell'utente. -->
+<div id="errore" class="box">
+  <div class="icon">⚠️</div>
+  <h1>Link non più valido</h1>
+  <p>Questo link è già stato usato oppure è scaduto.</p>
+  <p>Torna all'app <strong>Vestinner</strong> e prova ad accedere: se la tua email risulta già confermata, entrerai subito. Altrimenti registrati di nuovo con lo stesso indirizzo per ricevere una nuova email.</p>
+</div>
+
+<p class="small">Vestinner</p>
+
+<script>
+  // Supabase aggiunge "error=" nell'indirizzo quando il link non è valido.
+  var hasError = window.location.hash.indexOf('error=') !== -1 ||
+                 window.location.search.indexOf('error=') !== -1;
+  document.getElementById(hasError ? 'errore' : 'ok').style.display = 'block';
+</script>
+
+</body>
+</html>
